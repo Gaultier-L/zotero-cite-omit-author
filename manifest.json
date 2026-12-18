@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Cite with Omit Author",
+  "version": "1.0.0",
+  "description": "Adds a command for Word and LibreOffice that opens the normal Zotero citation dialog with Omit Author already ticked for every item you add.",
+  "applications": {
+    "zotero": {
+      "id": "cite-omit-author@local.plugin",
+      "update_url": "https://127.0.0.1/cite-omit-author/updates.json",
+      "strict_min_version": "7.1",
+      "strict_max_version": "*"
+    }
+  }
+}
