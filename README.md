@@ -49,6 +49,8 @@ unqualified:
 End Sub
 ```
 
+Instead of pasting, you can also download [CiteOmitAuthor.bas](macros/CiteOmitAuthor.bas?raw=true), select **Normal**, and use **File → Import File…** in the Visual Basic Editor.
+
 #### LibreOffice
 
 1. **Tools → Macros → Edit Macros…**
