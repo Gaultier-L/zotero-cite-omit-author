@@ -97,3 +97,7 @@ Zotero's buttons and macros in Word and LibreOffice don't do the work themselves
 - Zotero: **Tools → Plugins →** Cite with Omit Author **→ Remove**.
 - Word: in the Visual Basic Editor, delete the module containing `CiteOmitAuthor` from **Normal**, and remove its shortcut.
 - LibreOffice: delete `CiteOmitAuthor` from **My Macros → Standard → Module1**, and remove its shortcut.
+
+## Credits
+
+Idea: [Gaultier-L](https://github.com/Gaultier-L). Code and documentation written by [Claude](https://claude.ai) (Anthropic).
